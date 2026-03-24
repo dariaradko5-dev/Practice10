@@ -44,7 +44,6 @@ public static void findConflicts(List<Event> events  ){
         for (int j = i + 1; j < events.size(); j++) {
             Event event1 = events.get(i);
             Event event2 = events.get(j);
-
             Instant start1 = DataTimeLab.toInstant(event1);
             Instant end1 = DataTimeLab.toInstantEnd(event1);
             Instant start2 = DataTimeLab.toInstant(event2);
